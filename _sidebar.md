@@ -17,7 +17,7 @@
 - Testrapport iteration 8
 
 #### Sprint Backlogs
-- [Iteration Förklaring](/Sprints/Iteration -- Förklaring)
+- [Iteration Förklaring](/Sprints/Iteration---Förklaring)
 - Iteration 1
 - ...
 - Iteration 8
