@@ -17,14 +17,15 @@
 - Testrapport iteration 8
 
 #### Sprint Backlogs
+- [Iteration -1](/Sprints/Iteration-minus-1)
 - [Iteration 0](/Sprints/Iteration-0)
 - Iteration 1
 - ...
 - Iteration 8
+- [Iteration - Förklaring](/Sprints/Iteration-Förklaring)
 
 ### Applikationen
 - [Källkod](Källkod)
 - [Körbar version av applikationen](Körbar) (frivillig)
 - [Demonstrationsfilm](Demonstrationsfilm)
 
-_Editera denna meny genom att klicka på "[Edit siderbar](_sidebar/edit)"_
