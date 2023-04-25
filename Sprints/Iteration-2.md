@@ -8,17 +8,20 @@ Denna vecka har jag som mål att fortsätta att lära mig React, och även börj
 
 ## Tidrapport:
 | Uppgift                          | Krav | Teststatus | Skattad tid (h) | Verklig tid (h) |
-|----------------------------------|------|------------|----------------|-----------------|
-| StandUp-vlogg                    |      |            | 2              |                 |
-| StandUp-möte                     |      |            | 2              |                 |
-| Sprint backlog                   |      |            | 3              |                 |
-| React                            |      |            | 10             |                 |
-| Kollegiala diskussioner          |      |            | 6              |                 |
-| Kurslitteratur                   |      |            | 1              |                 |
-| Testplan                         |      |            | 6              |                 |
-| Börja skapa prototyper           |      |            | 8              |                 |
-| Issues                           |      |            | 2              |                 |
-| **Summerad tid denna iteration** |      |            | **40**         | **0**           |
-| Tid sedan föregående iteration   |      |            |                | 84              |
-| **Total tid i projektet**        |      |            |                | **84**          |
+|----------------------------------|------|------------|-----------------|-----------------|
+| StandUp-vlogg                    |      |            | 2               | 0               |
+| StandUp-möte                     |      |            | 2               | 1               |
+| Sprint backlog                   |      |            | 3               | 2               |
+| React                            |      |            | 10              | 11              |
+| Kollegiala diskussioner          |      |            | 6               | 6               |
+| Kurslitteratur                   |      |            | 1               | 0               |
+| Testplan                         |      |            | 6               | 0               |
+| Börja skapa prototyper           |      |            | 8               | 10              |
+| Issues                           |      |            | 2               | 0               |
+| Reparera fel med git             |      |            | 0               | 1               |
+| Design                           |      |            | 0               | 5               |
+| **Summerad tid denna iteration** |      |            | **40**          | **36**          |
+| Tid sedan föregående iteration   |      |            |                 | **84**          |
+| Total tid i projektet            |      |            |                 | **120**         |
+
 
