@@ -8,17 +8,19 @@ Denna vecka kommer mycket tid och energi läggas på att förbereda inför den m
 
 ## Tidrapport:
 
-| Uppgift                        | Krav | Teststatus | Skattad tid (h) | Verklig tid (h) |
-|--------------------------------|------|------------|-----------------|-----------------|
-| StandUp-möte                   |      |            | 2               |                 |
-| Sprint backlog                 |      |            | 3               |                 |
-| Kurslitteratur                 |      |            | 6               |                 |
-| Förberedelser inför muntan     |      |            | 5               |                 |
-| Muntlig tentamen               |      |            | 1               |                 |
-| Testning & testplan            |      |            | 5               |                 |
-| Prototyper - backend           |      |            | 4               |                 |
-| Kollegiala diskussioner        |      |            | 6               |                 |
-| **Summerad tid denna iteration** |      |          | **32**          | **0**           |
-| Tid sedan föregående iteration |      |            |                 | **160**         |
-| Total tid i projektet          |      |            |                 | **160**         |
+| Uppgift                         | Krav | Teststatus | Skattad tid (h) | Verklig tid (h) |
+|---------------------------------|------|------------|-----------------|-----------------|
+| StandUp-möte                    |      |            | 2               | 2               |
+| Sprint backlog                  |      |            | 3               | 2               |
+| Kurslitteratur                  |      |            | 6               | 0               |
+| Förberedelser inför muntan      |      |            | 5               | 15              |
+| Muntlig tentamen                |      |            | 1               | 1               |
+| Testning & testplan             |      |            | 5               | 3               |
+| Prototyper - backend            |      |            | 4               | 0               |
+| Kollegiala diskussioner         |      |            | 6               | 8               |
+| Elasticsearch                  |      |            | 0               | 1               |
+| **Summerad tid denna iteration** |      |            | **32**          | **32**          |
+| Tid sedan föregående iteration  |      |            |                 | **160**         |
+| Total tid i projektet           |      |            |                 | **192**         |
+
 
