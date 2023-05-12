@@ -12,9 +12,11 @@
 
 #### Testning
 - [Testspecifikation](Testning/Testspecifikation)
-- [Testrapport](Testning/Testrapport 1) iteration 1
+- [Testrapport iteration 1-4](Testning/Testrapport-1-till-4)
+- [Testrapport iteration 5](Testning/Testrapport-5)
 - ...
 - Testrapport iteration 8
+- [Testrapport - Förklaring](Testning/Testrapport-Förklaring)
 
 #### Sprint Backlogs
 - [Iteration -1](/Sprints/Iteration-minus-1)
