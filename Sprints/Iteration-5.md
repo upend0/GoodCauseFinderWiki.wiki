@@ -8,15 +8,16 @@ Denna vecka har jag planerat att lägga stor vikt vid att jobba med testning och
 
 ## Tidrapport:
 
-| Uppgift                 | Krav | Teststatus | Skattad tid (h) | Verklig tid (h) |
-|-------------------------|------|------------|-----------------|-----------------|
-| StandUp-möte            |      |            | 2               |                 |
-| Sprint backlog          |      |            | 3               |                 |
-| Testning & testplan     |      |            | 14              |                 |
-| Skrapning               |      |            | 12              |                 |
-| Elasticsearch          |      |            | 3               |                 |
-| Kollegiala diskussioner |      |            | 6               |                 |
-| **Summerad tid denna iteration** |      |      | **40**          | **0**           |
+| Uppgift                      | Krav | Teststatus | Skattad tid (h) | Verklig tid (h) |
+|------------------------------|------|------------|-----------------|-----------------|
+| StandUp-möte                 |      |            | 2               | 2               |
+| Sprint backlog               |      |            | 3               | 2               |
+| Testning & testplan          |      |            | 14              | 15              |
+| Skrapning                    |      |            | 12              | 13              |
+| Elasticsearch               |      |            | 3               | 0               |
+| Kollegiala diskussioner      |      |            | 6               | 6               |
+| Problemlösning med git       |      |            | 0               | 2               |
+| Krav                         |      |            | 0               | 1               |
+| **Summerad tid denna iteration** |      |      | **40**          | **41**          |
 | Tid sedan föregående iteration  |      |            |                 | **192**         |
-| Total tid i projektet   |      |            |                 | **192**         |
-
+| Total tid i projektet        |      |            |                 | **233**         |
