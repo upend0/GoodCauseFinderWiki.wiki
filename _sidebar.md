@@ -27,6 +27,7 @@
 - [Iteration 4](/Sprints/Iteration-4)
 - [Iteration 5](/Sprints/Iteration-5)
 - [Iteration 6](/Sprints/Iteration-6)
+- [Iteration 7](/Sprints/Iteration-7)
 - ...
 - Iteration 8
 - [Iteration - Förklaring](/Sprints/Iteration-Förklaring)
