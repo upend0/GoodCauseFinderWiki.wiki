@@ -8,6 +8,41 @@ Det ska finnas projekt från minst tre biståndsorganisationer. Issue #2.
 -	Antalet biståndsorganisationer representerade bland projekten bör vara minst tre.
 -	Varje biståndsorganisation bör ha åtminstone ett projekt presenterat.
 
+## Testfall 3 & 4 & 5  
+-	Användaren ska kunna filtrera projekt efter kategori. Issue #3.
+-	Användaren ska kunna filtrera efter en kategori i taget. Issue #4.
+-	Det ska finnas minst 3 kategorier att filtrera efter. Issue #5.
+### Teststeg:
+1.	Starta applikationen och navigera till sidan där projekten visas.
+2.	Kontrollera att det finns minst tre olika kategorier att filtrera projekten efter.
+3.	Välj en kategori att filtrera efter, till exempel "Hälsa", genom att klicka på knappen med texten ”Hälsa”.
+4.	Kontrollera att endast projekten som ungefär bör tillhöra kategorin "Hälsa" visas på sidan.
+5.	Upprepa steg 3-4 för att testa filtrering efter varje tillgänglig kategori.
+6.	Prova att filtrera efter flera kategorier samtidigt genom att klicka på de olika knapparna med kategorier efter varandra och verifiera att endast en knapp åt gången är markerad med en blå-grön färg.
+7.	Testa att filtrera efter en kategori i taget och kontrollera att filtret återställs när en ny kategori väljs.
+### Förväntat resultat:
+-	Det bör finnas minst tre olika kategorier att filtrera projekten efter.
+-	När en kategori väljs att filtrera efter, bör endast projekten som tillhör den valda kategorin visas på sidan.
+-	Projekten som inte tillhör den valda kategorin bör vara dolda eller borttagna från visningen.
+-	Filtret bör återställas när en ny kategori väljs att filtrera efter.
+
+## Testfall 6 & 7 & 8  
+-	Applikationen ska presentera sökresultat som matchar filtreringen i form av en lista med brickor. Issue #6.
+-	Användaren ska kunna scrolla igenom en översikt av resultaten. Issue #7.
+-	I resultatet ska varje projekt representeras av en bricka. Issue #8.
+### Teststeg:
+1.	Starta applikationen och navigera till sidan där projekten visas.
+2.	Klicka på en av kategori-knapparna för filtrering.
+3.	Kontrollera att resultatet visas i form av en lista med brickor.
+4.	Verifiera att varje projekt representeras av en bricka i resultatet.
+5.	Rulla igenom översikten av resultaten genom att scrolla nedåt.
+6.	Kontrollera att flera brickor visas på skärmen samtidigt och att användaren kan se en översikt över resultaten.
+7.	Upprepa steg 2-6 för att testa olika filtreringar och verifiera att resultaten presenteras som en lista med brickor, att användaren kan scrolla igenom resultaten och att varje projekt representeras av en bricka.
+### Förväntat resultat:
+-	Applikationen bör presentera filtreringsresultatet i form av en lista med brickor.
+-	Varje projekt bör representeras av en bricka i sökresultatet.
+-	Användaren bör kunna scrolla genom översikten av sökresultaten för att se flera brickor.
+
 ## Testfall 9
 Projekts bricka innehåller bild, överskrift/projektnamn och namn på organisationen som driver projektet. Issue #9.
 ### Teststeg:
