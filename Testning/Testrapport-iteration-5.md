@@ -1,5 +1,3 @@
-# Testrapport iteration 5
-
 ## Testresultat – test 9 – utfört 20230512 under iteration 5
 Projekts bricka innehåller bild, överskrift/projektnamn och namn på organisationen som driver projektet. Issue #9.
 
