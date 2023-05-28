@@ -34,3 +34,7 @@ Issue#13: Applikationen ska möjliggöra vidare navigering till organisationerna
 **Testresultat:** 
 Alla steg i testfallet var framgångsrika och uppfyllde de specificerade kraven. Informationssidan om ett specifikt projekt innehöll en bild som korrekt representerade projektet, en tydlig överskrift/projektnamn och namnet på organisationen. Sidan innehöll också en utförlig text med projektinformation hämtad direkt från organisationens webbplats. En knapp för att stödja projektet fanns och när den klickades på navigerade webbläsaren korrekt till donationsidan för organisationen.
 Detta bekräftar att funktionaliteten för informationssidan om ett specifikt projekt och möjligheten att navigera vidare till organisationernas donationsidor är implementerad och fungerar som förväntat.
+
+![Test 11 & 13](/Testning/bilder/test11-1.png)
+
+![Test 11 & 13](/Testning/bilder/test11-2.png)
