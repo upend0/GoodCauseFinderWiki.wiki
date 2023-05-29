@@ -4,7 +4,7 @@
 #### Dokumentation
 - [Post Mortem - Slutrapport](/Dokument/Slutrapport)
 - [Projektvision](/Dokument/Projektvision)
-- [Arkitektur och systemdesgin](/Dokument/Arkitektur)
+- [Arkitektur och systemdesgin](/Dokument/Arkitektur-&-systemdesign)
 - [Kravspecifikation](Dokument/Kravspecifikation)
 - [Projektplan](/Dokument/Projektplan) (frivillig)
 - [Risklista](/Dokument/Risklista) (frivillig)
