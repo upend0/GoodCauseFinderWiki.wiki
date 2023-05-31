@@ -13,3 +13,6 @@ Issue #12: Från info-sidan om ett projekt ska användaren kunna backa för att 
 **Testresultat:** 
 Steg 7 i testfallet misslyckades. Vid användning av backa-knappen eller webbläsarens backa-funktion kom inte användaren tillbaka till filtreringsresultatet. Istället kom de till sidan där alla projekt visas. Detta indikerar att funktionaliteten för att navigera tillbaka till filtreringsresultatet från info-sidan om ett projekt inte fungerar som förväntat.
 
+## Slutgiltig testning
+
+I slutet av projektet kördes alla test återigen. Än en gång gick alla test igenom förutom testfall #12.
