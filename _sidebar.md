@@ -16,8 +16,7 @@
 - [Testrapport iteration 5](Testning/Testrapport-iteration-5)
 - [Testrapport iteration 6](Testning/Testrapport-iteration-6)
 - [Testrapport iteration 7](Testning/Testrapport-iteration-7)
-- ...
-- Testrapport iteration 8
+- [Testrapport iteration 8](Testning/Testrapport-iteration-8)
 - [Testspecifikation - Förklaring](Testning/Testspecifikation-Förklaring)
 - [Testrapport - Förklaring](Testning/Testrapport-Förklaring)
 
