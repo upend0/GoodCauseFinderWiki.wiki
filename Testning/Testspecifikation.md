@@ -103,3 +103,37 @@ Issue#13: Applikationen ska möjliggöra vidare navigering till organisationerna
 -	Informationssidan bör ha en tydlig knapp för att stödja projektet.
 -	När användaren klickar på stödja-knappen bör webbläsaren navigera till rätt donationsida för organisationen.
 
+## Testfall 12
+Issue #12: Från info-sidan om ett projekt ska användaren kunna backa för att komma tillbaka till filtreringsresultatet.
+
+### Teststeg:
+1.	Starta applikationen och navigera till sidan ”Projekt”.
+2.	Klicka på en av knapparna ”Hälsa”, ”Jämställdhet” eller ”Utbildning” för att filtrera efter denna kategori.
+3.	Klicka på ett projekt i filtreringsresultatet för att öppna info-sidan om projektet.
+4.	Kontrollera att info-sidan om projektet visas korrekt.
+5.	Verifiera att det finns en möjlighet för användaren att backa eller gå tillbaka till filtreringsresultatet.
+6.	Klicka på backa-knappen eller använd webbläsarens backa-funktion för att navigera tillbaka.
+7.	Kontrollera att användaren har framgångsrikt återvänt till filtreringsresultatet där de tidigare projekten visas.
+### Förväntat resultat:
+-	När användaren öppnar info-sidan om ett projekt ska det finnas en möjlighet att backa för att återvända till filtreringsresultatet.
+-	När användaren använder backa-funktionen eller klickar på backa-knappen bör de navigera tillbaka till filtreringsresultatet där de tidigare projekten visas.
+
+## Automatiskt test – Erikshjälpen Scraper
+Det automatiska testet återfinns i serverkoden för Good Cause Finder, i filen scraper.test.js i mappen test. Det körs genom att köra kommandot ’npm run test’ i terminalen.
+
+### Syfte:
+Testet syftar till att verifiera om webbsidan https://erikshjalpen.se/vad-vi-gor/ innehåller element med klasserna "entries" och "entry", samt a-taggar med giltiga href-attribut. Detta test är viktigt för skrapningen av webbplatsen eftersom det säkerställer att de nödvändiga elementen och länkarna finns på plats. Det bidrar till att utveckla en pålitlig skrapningslösning och undvika felaktiga eller ofullständiga datautvinningar.
+
+### Förutsättningar:
+-	Testet körs med hjälp av Puppeteer och kräver en fungerande internetanslutning.
+-	En kompatibel version av Puppeteer är installerad.
+
+### Testdata: 
+Inga specifika testdata behövs för detta test.
+
+### Förväntat resultat:
+-	Om det finns element med klassen "entries" på webbsidan.
+-	Inom varje "entries"-element finns element med klassen "entry". 
+-	Inom varje "entry"-element finns a-taggar med giltiga href-attribut. 
+-	Värdet av "hasEntriesWithEntryAndHrefs" är true.
+
