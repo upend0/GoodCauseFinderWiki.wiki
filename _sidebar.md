@@ -2,13 +2,14 @@
 
 ---
 #### Dokumentation
-- [Post Mortem - Slutrapport](/Dokument/Slutrapport)
+- [Slutrapport](/Dokument/Slutrapport)
 - [Projektvision](/Dokument/Projektvision)
 - [Arkitektur och systemdesgin](/Dokument/Arkitektur-&-systemdesign)
 - [Kravspecifikation](Dokument/Kravspecifikation)
-- [Projektplan](/Dokument/Projektplan) (frivillig)
-- [Risklista](/Dokument/Risklista) (frivillig)
-- [Ordlista](/Dokument/Ordlista) (frivillig)
+- [Projektplan (frivillig)](/Dokument/Projektplan)
+- [Risklista (frivillig)](/Dokument/Risklista)
+- [Ordlista (frivillig)](/Dokument/Ordlista)
+- [Slutrapport - Förklaring](/Dokument/Slutrapport-Förklaring)
 
 #### Testning
 - [Testöversikt](Testning/Testöversikt)
@@ -36,6 +37,6 @@
 
 ### Applikationen
 - [Källkod](Källkod)
-- [Körbar version av applikationen](Körbar) (frivillig)
+- [Körbar version av applikationen (frivillig)](Körbar)
 - [Demonstrationsfilm](Demonstrationsfilm)
 
