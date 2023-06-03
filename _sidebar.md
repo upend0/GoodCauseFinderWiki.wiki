@@ -37,6 +37,6 @@
 
 ### Applikationen
 - [Källkod](Källkod)
-- [Körbar version av applikationen (frivillig)](Körbar)
+- [Driftsatt applikation](Driftsatt-applikation)
 - [Demonstrationsfilm](Demonstrationsfilm)
 
