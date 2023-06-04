@@ -7,18 +7,28 @@ Förra veckan var tanken att jag skulle implimentera en filtreringsfunktion med 
 Denna sista vecka av kursen har jag det stora målet att bli klar med projektet. För att uppnå detta mål ska jag under veckan fokusera på driftsättning och dokumentation. Driftsättningen anar jag kommer att vara knölig och långdragen, och därför beräknar jag att behöva lägga mycket tid på den. Den dokumentation som jag har kvar att göra i projektet innefattar att skriva om arkitekturen, dokumentera buggar, skriva ett pm, samt spela in en video. Därtill har jag tre manuella jag behöver skriva, samt dokumentera mitt automatiska test. Om jag hinner, vill jag även skriva README till båda mina projekt.
 
 ## Tidrapport:
-| Uppgift                         | Issue | Teststatus| Skattad tid (h) | Verklig tid (h) |
-|---------------------------------|-------|-----------|-----------------|-----------------|
-| Driftsättning                   | #41   |           | 25              |                 |
-| Arkitektur                      | #40   |           | 2               |                 |
-| Skriva tester                   | #45, 51, 52, 53 |           | 10              |                 |
-| Sprint backlog                  |       |           | 2               |                 |
-| Dokumentera buggar              | #54   |           | 2               |                 |
-| Skriva PM                       | #55   |           | 3               |                 |
-| Spela in video                  | #56   |           | 2               |                 |
-| Skriva README x 2               | #39   |           | 2               |                 |
-| Kollegiala diskussioner         |       |           | 12              |                 |
-| **Summerad tid denna iteration**|       |           | **60**          | **0**           |
-| Tid sedan föregående iteration  |       |           |                 | **327**         |
-| Total tid i projektet           |       |           |                 | **327**         |
+| Uppgift                             | Issue          | Teststatus | Skattad tid (h) | Verklig tid (h) |
+|-------------------------------------|----------------|------------|-----------------|-----------------|
+| Driftsättning                       | #41            |            | 25              | 13              |
+| Arkitektur                          | #40            |            | 2               | 2               |
+| Testning                            | #45, 51, 52, 53 |            | 10              | 7               |
+| Sprint backlog                      |                |            | 2               | 3               |
+| Dokumentera buggar                  | #54            |            | 2               | 3               |
+| Skriva PM                           | #55            |            | 3               | 14              |
+| Spela in video                      | #56            |            | 2               | 1               |
+| Skriva README x 2                   | #39            |            | 2               | 2               |
+| Kollegiala diskussioner             |                |            | 12              | 11              |
+| Korrekturläsning av klasskamrats PM |                |            | 0               | 2               |
+| Skriva JSDOC                        | #48            |            | 0               | 1               |
+| Skriva startsida till wikin         | #59            |            | 0               | 1               |
+| Skriva övrig dokumentation          |                |            | 0               | 2               |
+| Om-oss-sida                         | #35            |            | 0               | 1               |
+| Fixa landningssidan                 | #63            |            | 0               | 1               |
+| Design                              |                |            | 0               | 2               |
+| Fixa bakgrundsbilden                | #25            |            | 0               | 1               |
+| Mergea                              | #68            |            | 0               | 1               |
+| **Summerad tid denna iteration**    |                |            | **60**          | **68**          |
+| Tid sedan föregående iteration      |                |            |                 | **327**         |
+| Total tid i projektet               |                |            |                 | **395**         |
+
 
