@@ -88,5 +88,9 @@ Länk till en driftsatt version av applikationen för en interaktiv upplevelse.
 ### [Demonstrationsfilm](Demonstrationsfilm)
 En video som visar applikationens funktioner och användning.
 
-Hoppas att du hittar den information du söker och att projektet kan vara till nytta för dig. Tveka inte att kontakta mig om du har några frågor eller feedback!
+Hoppas att du hittar den information du söker och att projektet kan vara till nytta för dig!
+
+Applikationen är utvecklad av Maria Fredriksson som ett projekt inom utbildningen Webbprogrammerare vid Linnéuniversitetet.
+
+Tveka inte att kontakta mig på [mf223wk@student.lnu.se](mailto:mf223wk@student.lnu.se) om du har några frågor eller feedback!
 

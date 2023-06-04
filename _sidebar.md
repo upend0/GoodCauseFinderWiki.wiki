@@ -6,10 +6,6 @@
 - [Projektvision](/Dokument/Projektvision)
 - [Arkitektur och systemdesgin](/Dokument/Arkitektur-&-systemdesign)
 - [Kravspecifikation](Dokument/Kravspecifikation)
-- [Projektplan (frivillig)](/Dokument/Projektplan)
-- [Risklista (frivillig)](/Dokument/Risklista)
-- [Ordlista (frivillig)](/Dokument/Ordlista)
-- [Slutrapport - Förklaring](/Dokument/Slutrapport-Förklaring)
 
 #### Testning
 - [Testöversikt](Testning/Testöversikt)
@@ -19,8 +15,6 @@
 - [Testrapport iteration 6](Testning/Testrapport-iteration-6)
 - [Testrapport iteration 7](Testning/Testrapport-iteration-7)
 - [Testrapport iteration 8](Testning/Testrapport-iteration-8)
-- [Testspecifikation - Förklaring](Testning/Testspecifikation-Förklaring)
-- [Testrapport - Förklaring](Testning/Testrapport-Förklaring)
 
 #### Sprint Backlogs
 - [Iteration -1](/Sprints/Iteration-minus-1)
@@ -33,7 +27,6 @@
 - [Iteration 6](/Sprints/Iteration-6)
 - [Iteration 7](/Sprints/Iteration-7)
 - [Iteration 8](/Sprints/Iteration-8)
-- [Iteration - Förklaring](/Sprints/Iteration-Förklaring)
 
 ### Applikationen
 - [Källkod](Källkod)
